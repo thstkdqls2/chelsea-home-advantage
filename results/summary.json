@@ -1,0 +1,18 @@
+{
+  "league_matches": 6080,
+  "seasons": 16,
+  "chelsea_matches": 608,
+  "halftime_draw_matches": 250,
+  "strength_excluded_matches": 30,
+  "bootstrap_repeats": 2000,
+  "bootstrap_valid": 2000,
+  "bootstrap_invalid": 0,
+  "random_seed": 42,
+  "observed_delta": 0.29034792368125695,
+  "ci_95": [
+    -0.3226694153034615,
+    0.884503926551562
+  ],
+  "observed_direction": "positive",
+  "interpretation": "The 95% interval includes zero; the direction is uncertain."
+}

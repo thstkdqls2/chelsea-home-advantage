@@ -1,0 +1,40 @@
+CHELSEA HOME ADVANTAGE PROJECT
+================================================================
+League matches: 6080 | Seasons: 16 | Chelsea: 608 | HT draws: 250
+
+[1] Main comparison (points per match)
+                    matches  wins  draws  losses  total_points  mean_points
+draw_type    venue                                                         
+0-0          Home        88    40     30      18           150        1.705
+             Away        81    24     34      23           106        1.309
+Scoring draw Home        45    22     15       8            81        1.800
+             Away        36    17     10       9            61        1.694
+
+[2] Home advantage and delta
+                advantage_0_0  advantage_scoring  delta
+opponent_group                                         
+All                    +0.396             +0.106 +0.290
+Strong                 +0.591             +0.260 +0.331
+Weak                   +0.383             -0.150 +0.533
+
+[3] Season bootstrap
+Repeats: 2000 | Valid: 2000 | Invalid: 0 | Seed: 42
+Observed delta: +0.290 | 95% CI: [-0.323, +0.885]
+The 95% interval includes zero; the direction is uncertain.
+
+[4] Opponent strength: prior PPG >= 1.5 (Strong), < 1.5 (Weak)
+Excluded (<5 prior games): 30
+                                   matches  wins  draws  losses  total_points  mean_points
+opponent_group draw_type    venue                                                         
+Strong         0-0          Home        28    10     12       6            42        1.500
+                            Away        22     3     11       8            20        0.909
+               Scoring draw Home        19     7      8       4            29        1.526
+                            Away        15     5      4       6            19        1.267
+Weak           0-0          Home        48    23     16       9            85        1.771
+                            Away        49    17     17      15            68        1.388
+               Scoring draw Home        22    12      6       4            42        1.909
+                            Away        17    10      5       2            35        2.059
+
+[5] Conclusion
+Observed difference: positive. Consistent with the proposed direction.
+Observational comparison only; no causal claim. Strength strata are descriptive.

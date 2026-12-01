@@ -1,0 +1,13 @@
+opponent_group,draw_type,venue,matches,wins,draws,losses,total_points,mean_points
+All,0-0,Home,88,40,30,18,150,1.7045454545454546
+All,0-0,Away,81,24,34,23,106,1.308641975308642
+All,Scoring draw,Home,45,22,15,8,81,1.8
+All,Scoring draw,Away,36,17,10,9,61,1.6944444444444444
+Strong,0-0,Home,28,10,12,6,42,1.5
+Strong,0-0,Away,22,3,11,8,20,0.9090909090909091
+Strong,Scoring draw,Home,19,7,8,4,29,1.5263157894736843
+Strong,Scoring draw,Away,15,5,4,6,19,1.2666666666666666
+Weak,0-0,Home,48,23,16,9,85,1.7708333333333333
+Weak,0-0,Away,49,17,17,15,68,1.3877551020408163
+Weak,Scoring draw,Home,22,12,6,4,42,1.9090909090909092
+Weak,Scoring draw,Away,17,10,5,2,35,2.0588235294117645

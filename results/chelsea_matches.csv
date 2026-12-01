@@ -1,0 +1,609 @@
+season,date,opponent,venue,ht_for,ht_against,ft_for,ft_against,draw_type,points,opponent_prior_points,opponent_prior_games,opponent_prior_ppg,strength
+2010-11,2010-08-14,West Brom,Home,2,0,6,0,Not a draw,3,0,0,,Insufficient history
+2010-11,2010-08-21,Wigan,Away,1,0,6,0,Not a draw,3,0,1,0.0,Insufficient history
+2010-11,2010-08-28,Stoke,Home,1,0,2,0,Not a draw,3,0,2,0.0,Insufficient history
+2010-11,2010-09-11,West Ham,Away,2,0,3,1,Not a draw,3,0,3,0.0,Insufficient history
+2010-11,2010-09-19,Blackpool,Home,4,0,4,0,Not a draw,3,7,4,1.75,Insufficient history
+2010-11,2010-09-25,Man City,Away,0,0,0,1,0-0,0,8,5,1.6,Strong
+2010-11,2010-10-03,Arsenal,Home,1,0,2,0,Not a draw,3,11,6,1.8333333333333333,Strong
+2010-11,2010-10-16,Aston Villa,Away,0,0,0,0,0-0,1,10,7,1.4285714285714286,Weak
+2010-11,2010-10-23,Wolves,Home,1,0,2,0,Not a draw,3,6,8,0.75,Weak
+2010-11,2010-10-30,Blackburn,Away,1,1,2,1,Scoring draw,3,9,9,1.0,Weak
+2010-11,2010-11-07,Liverpool,Away,0,2,0,2,Not a draw,0,12,10,1.2,Weak
+2010-11,2010-11-10,Fulham,Home,1,0,1,0,Not a draw,3,13,11,1.1818181818181819,Weak
+2010-11,2010-11-14,Sunderland,Home,0,1,0,3,Not a draw,0,16,12,1.3333333333333333,Weak
+2010-11,2010-11-20,Birmingham,Away,0,1,0,1,Not a draw,0,13,13,1.0,Weak
+2010-11,2010-11-28,Newcastle,Away,1,1,1,1,Scoring draw,1,18,14,1.2857142857142858,Weak
+2010-11,2010-12-04,Everton,Home,1,0,1,1,Not a draw,1,16,15,1.0666666666666667,Weak
+2010-11,2010-12-12,Tottenham,Away,0,1,1,1,Not a draw,1,26,16,1.625,Strong
+2010-11,2010-12-27,Arsenal,Away,0,1,1,3,Not a draw,0,32,17,1.8823529411764706,Strong
+2010-11,2010-12-29,Bolton,Home,0,0,1,0,0-0,3,29,19,1.5263157894736843,Strong
+2010-11,2011-01-02,Aston Villa,Home,1,1,3,3,Scoring draw,1,20,19,1.0526315789473684,Weak
+2010-11,2011-01-05,Wolves,Away,0,1,0,1,Not a draw,0,18,20,0.9,Weak
+2010-11,2011-01-15,Blackburn,Home,0,0,2,0,0-0,3,28,22,1.2727272727272727,Weak
+2010-11,2011-01-24,Bolton,Away,2,0,4,0,Not a draw,3,30,23,1.3043478260869565,Weak
+2010-11,2011-02-01,Sunderland,Away,2,2,4,2,Scoring draw,3,37,24,1.5416666666666667,Strong
+2010-11,2011-02-06,Liverpool,Home,0,0,0,1,0-0,0,35,25,1.4,Weak
+2010-11,2011-02-14,Fulham,Away,0,0,0,0,0-0,1,30,26,1.1538461538461537,Weak
+2010-11,2011-03-01,Man United,Home,0,1,2,1,Not a draw,3,60,27,2.2222222222222223,Strong
+2010-11,2011-03-07,Blackpool,Away,1,0,3,1,Not a draw,3,32,28,1.1428571428571428,Weak
+2010-11,2011-03-20,Man City,Home,0,0,2,0,0-0,3,53,29,1.8275862068965518,Strong
+2010-11,2011-04-02,Stoke,Away,1,1,1,1,Scoring draw,1,37,30,1.2333333333333334,Weak
+2010-11,2011-04-09,Wigan,Home,0,0,1,0,0-0,3,31,31,1.0,Weak
+2010-11,2011-04-16,West Brom,Away,3,1,3,1,Not a draw,3,39,32,1.21875,Weak
+2010-11,2011-04-20,Birmingham,Home,2,0,3,1,Not a draw,3,38,32,1.1875,Weak
+2010-11,2011-04-23,West Ham,Home,1,0,3,0,Not a draw,3,32,33,0.9696969696969697,Weak
+2010-11,2011-04-30,Tottenham,Home,1,1,2,1,Scoring draw,3,55,33,1.6666666666666667,Strong
+2010-11,2011-05-08,Man United,Away,0,2,1,2,Not a draw,0,73,35,2.085714285714286,Strong
+2010-11,2011-05-15,Newcastle,Home,1,1,2,2,Scoring draw,1,44,36,1.2222222222222223,Weak
+2010-11,2011-05-22,Everton,Away,0,0,0,1,0-0,0,51,37,1.3783783783783783,Weak
+2011-12,2011-08-14,Stoke,Away,0,0,0,0,0-0,1,0,0,,Insufficient history
+2011-12,2011-08-20,West Brom,Home,0,1,2,1,Not a draw,3,0,1,0.0,Insufficient history
+2011-12,2011-08-27,Norwich,Home,1,0,3,1,Not a draw,3,2,2,1.0,Insufficient history
+2011-12,2011-09-10,Sunderland,Away,1,0,2,1,Not a draw,3,2,3,0.6666666666666666,Insufficient history
+2011-12,2011-09-18,Man United,Away,0,3,1,3,Not a draw,0,12,4,3.0,Insufficient history
+2011-12,2011-09-24,Swansea,Home,2,0,4,1,Not a draw,3,5,5,1.0,Weak
+2011-12,2011-10-02,Bolton,Away,4,0,5,1,Not a draw,3,3,6,0.5,Weak
+2011-12,2011-10-15,Everton,Home,2,0,3,1,Not a draw,3,7,6,1.1666666666666667,Weak
+2011-12,2011-10-23,QPR,Away,0,1,0,1,Not a draw,0,9,8,1.125,Weak
+2011-12,2011-10-29,Arsenal,Home,2,1,3,5,Not a draw,0,13,9,1.4444444444444444,Weak
+2011-12,2011-11-05,Blackburn,Away,0,0,1,0,0-0,3,6,10,0.6,Weak
+2011-12,2011-11-20,Liverpool,Home,0,1,1,2,Not a draw,0,19,11,1.7272727272727273,Strong
+2011-12,2011-11-26,Wolves,Home,3,0,3,0,Not a draw,3,11,12,0.9166666666666666,Weak
+2011-12,2011-12-03,Newcastle,Away,1,0,3,0,Not a draw,3,26,13,2.0,Strong
+2011-12,2011-12-12,Man City,Home,1,1,2,1,Scoring draw,3,38,14,2.7142857142857144,Strong
+2011-12,2011-12-17,Wigan,Away,0,0,1,1,0-0,1,12,15,0.8,Weak
+2011-12,2011-12-22,Tottenham,Away,1,1,1,1,Scoring draw,1,34,15,2.2666666666666666,Strong
+2011-12,2011-12-26,Fulham,Home,0,0,1,1,0-0,1,18,17,1.0588235294117647,Weak
+2011-12,2011-12-31,Aston Villa,Home,1,1,1,3,Scoring draw,0,20,18,1.1111111111111112,Weak
+2011-12,2012-01-02,Wolves,Away,0,0,2,1,0-0,3,17,19,0.8947368421052632,Weak
+2011-12,2012-01-14,Sunderland,Home,1,0,1,0,Not a draw,3,24,20,1.2,Weak
+2011-12,2012-01-21,Norwich,Away,0,0,0,0,0-0,1,28,21,1.3333333333333333,Weak
+2011-12,2012-01-31,Swansea,Away,0,1,1,1,Not a draw,1,26,22,1.1818181818181819,Weak
+2011-12,2012-02-05,Man United,Home,1,0,3,3,Not a draw,1,54,23,2.347826086956522,Strong
+2011-12,2012-02-11,Everton,Away,0,1,0,2,Not a draw,0,30,24,1.25,Weak
+2011-12,2012-02-25,Bolton,Home,0,0,3,0,0-0,3,20,25,0.8,Weak
+2011-12,2012-03-03,West Brom,Away,0,0,0,1,0-0,0,32,26,1.2307692307692308,Weak
+2011-12,2012-03-10,Stoke,Home,0,0,1,0,0-0,3,36,27,1.3333333333333333,Weak
+2011-12,2012-03-21,Man City,Away,0,0,1,2,0-0,0,66,28,2.357142857142857,Strong
+2011-12,2012-03-24,Tottenham,Home,0,0,0,0,0-0,1,54,29,1.8620689655172413,Strong
+2011-12,2012-03-31,Aston Villa,Away,1,0,4,2,Not a draw,3,33,29,1.1379310344827587,Weak
+2011-12,2012-04-07,Wigan,Home,0,0,2,1,0-0,3,28,31,0.9032258064516129,Weak
+2011-12,2012-04-09,Fulham,Away,1,0,1,1,Not a draw,1,42,32,1.3125,Weak
+2011-12,2012-04-21,Arsenal,Away,0,0,0,0,0-0,1,64,34,1.8823529411764706,Strong
+2011-12,2012-04-29,QPR,Home,4,0,6,1,Not a draw,3,34,35,0.9714285714285714,Weak
+2011-12,2012-05-02,Newcastle,Home,0,1,0,2,Not a draw,0,62,35,1.7714285714285714,Strong
+2011-12,2012-05-08,Liverpool,Away,0,3,1,4,Not a draw,0,49,36,1.3611111111111112,Weak
+2011-12,2012-05-13,Blackburn,Home,2,0,2,1,Not a draw,3,31,37,0.8378378378378378,Weak
+2012-13,2012-08-19,Wigan,Away,2,0,2,0,Not a draw,3,0,0,,Insufficient history
+2012-13,2012-08-22,Reading,Home,1,2,4,2,Not a draw,3,1,1,1.0,Insufficient history
+2012-13,2012-08-25,Newcastle,Home,2,0,2,0,Not a draw,3,3,1,3.0,Insufficient history
+2012-13,2012-09-15,QPR,Away,0,0,0,0,0-0,1,1,3,0.3333333333333333,Insufficient history
+2012-13,2012-09-22,Stoke,Home,0,0,1,0,0-0,3,4,4,1.0,Insufficient history
+2012-13,2012-09-29,Arsenal,Away,1,1,2,1,Scoring draw,3,9,5,1.8,Strong
+2012-13,2012-10-06,Norwich,Home,3,1,4,1,Not a draw,3,3,6,0.5,Weak
+2012-13,2012-10-20,Tottenham,Away,1,0,4,2,Not a draw,3,14,7,2.0,Strong
+2012-13,2012-10-28,Man United,Home,1,2,2,3,Not a draw,0,18,8,2.25,Strong
+2012-13,2012-11-03,Swansea,Away,0,0,1,1,0-0,1,11,9,1.2222222222222223,Weak
+2012-13,2012-11-11,Liverpool,Home,1,0,1,1,Not a draw,1,11,10,1.1,Weak
+2012-13,2012-11-17,West Brom,Away,1,1,1,2,Scoring draw,0,20,11,1.8181818181818181,Strong
+2012-13,2012-11-25,Man City,Home,0,0,0,0,0-0,1,28,12,2.3333333333333335,Strong
+2012-13,2012-11-28,Fulham,Home,0,0,0,0,0-0,1,16,13,1.2307692307692308,Weak
+2012-13,2012-12-01,West Ham,Away,1,0,1,3,Not a draw,0,19,14,1.3571428571428572,Weak
+2012-13,2012-12-08,Sunderland,Away,2,0,3,1,Not a draw,3,13,14,0.9285714285714286,Weak
+2012-13,2012-12-23,Aston Villa,Home,3,0,8,0,Not a draw,3,18,17,1.0588235294117647,Weak
+2012-13,2012-12-26,Norwich,Away,1,0,1,0,Not a draw,3,25,18,1.3888888888888888,Weak
+2012-13,2012-12-30,Everton,Away,1,1,2,1,Scoring draw,3,33,19,1.736842105263158,Strong
+2012-13,2013-01-02,QPR,Home,0,0,0,1,0-0,0,10,20,0.5,Weak
+2012-13,2013-01-12,Stoke,Away,1,0,4,0,Not a draw,3,29,21,1.380952380952381,Weak
+2012-13,2013-01-16,Southampton,Home,2,0,2,2,Not a draw,1,21,21,1.0,Weak
+2012-13,2013-01-20,Arsenal,Home,2,0,2,1,Not a draw,3,34,21,1.619047619047619,Strong
+2012-13,2013-01-30,Reading,Away,1,0,2,2,Not a draw,1,19,23,0.8260869565217391,Weak
+2012-13,2013-02-02,Newcastle,Away,0,1,2,3,Not a draw,0,24,24,1.0,Weak
+2012-13,2013-02-09,Wigan,Home,1,0,4,1,Not a draw,3,21,25,0.84,Weak
+2012-13,2013-02-24,Man City,Away,0,0,0,2,0-0,0,53,26,2.0384615384615383,Strong
+2012-13,2013-03-02,West Brom,Home,1,0,1,0,Not a draw,3,40,27,1.4814814814814814,Weak
+2012-13,2013-03-17,West Ham,Home,1,0,2,0,Not a draw,3,33,28,1.1785714285714286,Weak
+2012-13,2013-03-30,Southampton,Away,1,2,1,2,Not a draw,0,31,30,1.0333333333333334,Weak
+2012-13,2013-04-07,Sunderland,Home,0,1,2,1,Not a draw,3,31,31,1.0,Weak
+2012-13,2013-04-17,Fulham,Away,2,0,3,0,Not a draw,3,40,32,1.25,Weak
+2012-13,2013-04-21,Liverpool,Away,1,0,2,2,Not a draw,1,50,33,1.5151515151515151,Strong
+2012-13,2013-04-28,Swansea,Home,2,0,2,0,Not a draw,3,42,33,1.2727272727272727,Weak
+2012-13,2013-05-05,Man United,Away,0,0,1,0,0-0,3,85,35,2.4285714285714284,Strong
+2012-13,2013-05-08,Tottenham,Home,2,1,2,2,Not a draw,1,65,35,1.8571428571428572,Strong
+2012-13,2013-05-11,Aston Villa,Away,0,1,2,1,Not a draw,3,40,36,1.1111111111111112,Weak
+2012-13,2013-05-19,Everton,Home,1,1,2,1,Scoring draw,3,63,37,1.7027027027027026,Strong
+2013-14,2013-08-18,Hull,Home,2,0,2,0,Not a draw,3,0,0,,Insufficient history
+2013-14,2013-08-21,Aston Villa,Home,1,1,2,1,Scoring draw,3,3,1,3.0,Insufficient history
+2013-14,2013-08-26,Man United,Away,0,0,0,0,0-0,1,3,1,3.0,Insufficient history
+2013-14,2013-09-14,Everton,Away,0,1,0,1,Not a draw,0,3,3,1.0,Insufficient history
+2013-14,2013-09-21,Fulham,Home,0,0,2,0,0-0,3,4,4,1.0,Insufficient history
+2013-14,2013-09-28,Tottenham,Away,0,1,1,1,Not a draw,1,12,5,2.4,Strong
+2013-14,2013-10-06,Norwich,Away,1,0,3,1,Not a draw,3,7,6,1.1666666666666667,Weak
+2013-14,2013-10-19,Cardiff,Home,1,1,4,1,Scoring draw,3,8,7,1.1428571428571428,Weak
+2013-14,2013-10-27,Man City,Home,1,0,2,1,Not a draw,3,16,8,2.0,Strong
+2013-14,2013-11-02,Newcastle,Away,0,0,0,2,0-0,0,11,9,1.2222222222222223,Weak
+2013-14,2013-11-09,West Brom,Home,1,0,2,2,Not a draw,1,13,10,1.3,Weak
+2013-14,2013-11-23,West Ham,Away,2,0,3,0,Not a draw,3,10,11,0.9090909090909091,Weak
+2013-14,2013-12-01,Southampton,Home,0,1,3,1,Not a draw,3,22,12,1.8333333333333333,Strong
+2013-14,2013-12-04,Sunderland,Away,2,1,4,3,Not a draw,3,8,13,0.6153846153846154,Weak
+2013-14,2013-12-07,Stoke,Away,1,1,2,3,Scoring draw,0,14,14,1.0,Weak
+2013-14,2013-12-14,Crystal Palace,Home,2,1,2,1,Not a draw,3,13,15,0.8666666666666667,Weak
+2013-14,2013-12-23,Arsenal,Away,0,0,0,0,0-0,1,35,16,2.1875,Strong
+2013-14,2013-12-26,Swansea,Home,1,0,1,0,Not a draw,3,20,17,1.1764705882352942,Weak
+2013-14,2013-12-29,Liverpool,Home,2,1,2,1,Not a draw,3,36,18,2.0,Strong
+2013-14,2014-01-01,Southampton,Away,0,0,3,0,0-0,3,27,19,1.4210526315789473,Weak
+2013-14,2014-01-11,Hull,Away,0,0,2,0,0-0,3,23,20,1.15,Weak
+2013-14,2014-01-19,Man United,Home,2,0,3,1,Not a draw,3,37,21,1.7619047619047619,Strong
+2013-14,2014-01-29,West Ham,Home,0,0,0,0,0-0,1,18,22,0.8181818181818182,Weak
+2013-14,2014-02-03,Man City,Away,1,0,1,0,Not a draw,3,53,23,2.3043478260869565,Strong
+2013-14,2014-02-08,Newcastle,Home,2,0,3,0,Not a draw,3,37,24,1.5416666666666667,Strong
+2013-14,2014-02-11,West Brom,Away,1,0,1,1,Not a draw,1,23,25,0.92,Weak
+2013-14,2014-02-22,Everton,Home,0,0,1,0,0-0,3,45,25,1.8,Strong
+2013-14,2014-03-01,Fulham,Away,0,0,3,1,0-0,3,21,27,0.7777777777777778,Weak
+2013-14,2014-03-08,Tottenham,Home,0,0,4,0,0-0,3,53,28,1.8928571428571428,Strong
+2013-14,2014-03-15,Aston Villa,Away,0,0,0,1,0-0,0,31,28,1.1071428571428572,Weak
+2013-14,2014-03-22,Arsenal,Home,4,0,6,0,Not a draw,3,62,29,2.1379310344827585,Strong
+2013-14,2014-03-29,Crystal Palace,Away,0,0,0,1,0-0,0,28,30,0.9333333333333333,Weak
+2013-14,2014-04-05,Stoke,Home,1,0,3,0,Not a draw,3,40,32,1.25,Weak
+2013-14,2014-04-13,Swansea,Away,0,0,1,0,0-0,3,33,33,1.0,Weak
+2013-14,2014-04-19,Sunderland,Home,1,1,1,2,Scoring draw,0,26,33,0.7878787878787878,Weak
+2013-14,2014-04-27,Liverpool,Away,1,0,2,0,Not a draw,3,80,35,2.2857142857142856,Strong
+2013-14,2014-05-04,Norwich,Home,0,0,0,0,0-0,1,32,36,0.8888888888888888,Weak
+2013-14,2014-05-11,Cardiff,Away,0,1,2,1,Not a draw,3,30,37,0.8108108108108109,Weak
+2014-15,2014-08-18,Burnley,Away,3,1,3,1,Not a draw,3,0,0,,Insufficient history
+2014-15,2014-08-23,Leicester,Home,0,0,2,0,0-0,3,1,1,1.0,Insufficient history
+2014-15,2014-08-30,Everton,Away,2,1,6,3,Not a draw,3,2,2,1.0,Insufficient history
+2014-15,2014-09-13,Swansea,Home,1,1,4,2,Scoring draw,3,9,3,3.0,Insufficient history
+2014-15,2014-09-21,Man City,Away,0,0,1,1,0-0,1,7,4,1.75,Insufficient history
+2014-15,2014-09-27,Aston Villa,Home,1,0,3,0,Not a draw,3,10,5,2.0,Strong
+2014-15,2014-10-05,Arsenal,Home,1,0,2,0,Not a draw,3,10,6,1.6666666666666667,Strong
+2014-15,2014-10-18,Crystal Palace,Away,1,0,2,1,Not a draw,3,8,7,1.1428571428571428,Weak
+2014-15,2014-10-26,Man United,Away,0,0,1,1,0-0,1,12,8,1.5,Strong
+2014-15,2014-11-01,QPR,Home,1,0,2,1,Not a draw,3,7,9,0.7777777777777778,Weak
+2014-15,2014-11-08,Liverpool,Away,1,1,2,1,Scoring draw,3,14,10,1.4,Weak
+2014-15,2014-11-22,West Brom,Home,2,0,2,0,Not a draw,3,13,11,1.1818181818181819,Weak
+2014-15,2014-11-29,Sunderland,Away,0,0,0,0,0-0,1,13,12,1.0833333333333333,Weak
+2014-15,2014-12-03,Tottenham,Home,2,0,3,0,Not a draw,3,20,13,1.5384615384615385,Strong
+2014-15,2014-12-06,Newcastle,Away,0,0,1,2,0-0,0,20,14,1.4285714285714286,Weak
+2014-15,2014-12-13,Hull,Home,1,0,2,0,Not a draw,3,13,15,0.8666666666666667,Weak
+2014-15,2014-12-22,Stoke,Away,1,0,2,0,Not a draw,3,19,16,1.1875,Weak
+2014-15,2014-12-26,West Ham,Home,1,0,2,0,Not a draw,3,31,17,1.8235294117647058,Strong
+2014-15,2014-12-28,Southampton,Away,1,1,1,1,Scoring draw,1,32,18,1.7777777777777777,Strong
+2014-15,2015-01-01,Tottenham,Away,1,3,3,5,Not a draw,0,31,19,1.631578947368421,Strong
+2014-15,2015-01-10,Newcastle,Home,1,0,2,0,Not a draw,3,27,20,1.35,Weak
+2014-15,2015-01-17,Swansea,Away,4,0,5,0,Not a draw,3,30,21,1.4285714285714286,Weak
+2014-15,2015-01-31,Man City,Home,1,1,1,1,Scoring draw,1,47,22,2.1363636363636362,Strong
+2014-15,2015-02-07,Aston Villa,Away,1,0,2,1,Not a draw,3,22,23,0.9565217391304348,Weak
+2014-15,2015-02-11,Everton,Home,0,0,1,0,0-0,3,27,24,1.125,Weak
+2014-15,2015-02-21,Burnley,Home,1,0,1,1,Not a draw,1,21,25,0.84,Weak
+2014-15,2015-03-04,West Ham,Away,1,0,1,0,Not a draw,3,39,27,1.4444444444444444,Weak
+2014-15,2015-03-15,Southampton,Home,1,1,1,1,Scoring draw,1,49,28,1.75,Strong
+2014-15,2015-03-22,Hull,Away,2,2,3,2,Scoring draw,3,28,29,0.9655172413793104,Weak
+2014-15,2015-04-04,Stoke,Home,1,1,2,1,Scoring draw,3,42,30,1.4,Weak
+2014-15,2015-04-12,QPR,Away,0,0,1,0,0-0,3,26,32,0.8125,Weak
+2014-15,2015-04-18,Man United,Home,1,0,1,0,Not a draw,3,65,32,2.03125,Strong
+2014-15,2015-04-26,Arsenal,Away,0,0,0,0,0-0,1,66,32,2.0625,Strong
+2014-15,2015-04-29,Leicester,Away,0,1,3,1,Not a draw,3,31,33,0.9393939393939394,Weak
+2014-15,2015-05-03,Crystal Palace,Home,1,0,1,0,Not a draw,3,42,34,1.2352941176470589,Weak
+2014-15,2015-05-10,Liverpool,Home,1,1,1,1,Scoring draw,1,61,35,1.7428571428571429,Strong
+2014-15,2015-05-18,West Brom,Away,0,1,0,3,Not a draw,0,41,36,1.1388888888888888,Weak
+2014-15,2015-05-24,Sunderland,Home,1,1,3,1,Scoring draw,3,38,37,1.027027027027027,Weak
+2015-16,2015-08-08,Swansea,Home,2,1,2,2,Not a draw,1,0,0,,Insufficient history
+2015-16,2015-08-16,Man City,Away,0,1,0,3,Not a draw,0,3,1,3.0,Insufficient history
+2015-16,2015-08-23,West Brom,Away,3,1,3,2,Not a draw,3,1,2,0.5,Insufficient history
+2015-16,2015-08-29,Crystal Palace,Home,0,0,1,2,0-0,0,6,3,2.0,Insufficient history
+2015-16,2015-09-12,Everton,Away,1,2,1,3,Not a draw,0,5,4,1.25,Insufficient history
+2015-16,2015-09-19,Arsenal,Home,0,0,2,0,0-0,3,10,5,2.0,Strong
+2015-16,2015-09-26,Newcastle,Away,0,1,2,2,Not a draw,1,2,6,0.3333333333333333,Weak
+2015-16,2015-10-03,Southampton,Home,1,1,1,3,Scoring draw,0,9,7,1.2857142857142858,Weak
+2015-16,2015-10-17,Aston Villa,Home,1,0,2,0,Not a draw,3,4,8,0.5,Weak
+2015-16,2015-10-24,West Ham,Away,0,1,1,2,Not a draw,0,17,9,1.8888888888888888,Strong
+2015-16,2015-10-31,Liverpool,Home,1,1,1,3,Scoring draw,0,14,10,1.4,Weak
+2015-16,2015-11-07,Stoke,Away,0,0,0,1,0-0,0,13,11,1.1818181818181819,Weak
+2015-16,2015-11-21,Norwich,Home,0,0,1,0,0-0,3,12,12,1.0,Weak
+2015-16,2015-11-29,Tottenham,Away,0,0,0,0,0-0,1,24,13,1.8461538461538463,Strong
+2015-16,2015-12-05,Bournemouth,Home,0,0,0,1,0-0,0,10,14,0.7142857142857143,Weak
+2015-16,2015-12-14,Leicester,Away,0,1,1,2,Not a draw,0,32,15,2.1333333333333333,Strong
+2015-16,2015-12-19,Sunderland,Home,2,0,3,1,Not a draw,3,12,16,0.75,Weak
+2015-16,2015-12-26,Watford,Home,1,1,2,2,Scoring draw,1,28,17,1.6470588235294117,Strong
+2015-16,2015-12-28,Man United,Away,0,0,0,0,0-0,1,29,18,1.6111111111111112,Strong
+2015-16,2016-01-03,Crystal Palace,Away,1,0,3,0,Not a draw,3,31,19,1.631578947368421,Strong
+2015-16,2016-01-13,West Brom,Home,1,1,2,2,Scoring draw,1,26,20,1.3,Weak
+2015-16,2016-01-16,Everton,Home,0,0,3,3,0-0,1,28,21,1.3333333333333333,Weak
+2015-16,2016-01-24,Arsenal,Away,1,0,1,0,Not a draw,3,44,22,2.0,Strong
+2015-16,2016-02-03,Watford,Away,0,0,0,0,0-0,1,32,23,1.391304347826087,Weak
+2015-16,2016-02-07,Man United,Home,0,0,1,1,0-0,1,40,24,1.6666666666666667,Strong
+2015-16,2016-02-13,Newcastle,Home,3,0,5,1,Not a draw,3,24,25,0.96,Weak
+2015-16,2016-02-27,Southampton,Away,0,1,2,1,Not a draw,3,40,26,1.5384615384615385,Strong
+2015-16,2016-03-01,Norwich,Away,2,0,2,1,Not a draw,3,24,27,0.8888888888888888,Weak
+2015-16,2016-03-05,Stoke,Home,1,0,1,1,Not a draw,1,42,28,1.5,Strong
+2015-16,2016-03-19,West Ham,Home,1,1,2,2,Scoring draw,1,49,29,1.6896551724137931,Strong
+2015-16,2016-04-02,Aston Villa,Away,2,0,4,0,Not a draw,3,16,31,0.5161290322580645,Weak
+2015-16,2016-04-09,Swansea,Away,0,1,0,1,Not a draw,0,37,32,1.15625,Weak
+2015-16,2016-04-16,Man City,Home,0,1,0,3,Not a draw,0,57,32,1.78125,Strong
+2015-16,2016-04-23,Bournemouth,Away,2,1,4,1,Not a draw,3,41,34,1.2058823529411764,Weak
+2015-16,2016-05-02,Tottenham,Home,0,2,2,2,Not a draw,1,69,35,1.9714285714285715,Strong
+2015-16,2016-05-07,Sunderland,Away,2,1,2,3,Not a draw,0,32,35,0.9142857142857143,Weak
+2015-16,2016-05-11,Liverpool,Away,1,0,1,1,Not a draw,1,58,36,1.6111111111111112,Strong
+2015-16,2016-05-15,Leicester,Home,0,0,1,1,0-0,1,80,37,2.1621621621621623,Strong
+2016-17,2016-08-15,West Ham,Home,0,0,2,1,0-0,3,0,0,,Insufficient history
+2016-17,2016-08-20,Watford,Away,0,0,2,1,0-0,3,1,1,1.0,Insufficient history
+2016-17,2016-08-27,Burnley,Home,2,0,3,0,Not a draw,3,3,2,1.5,Insufficient history
+2016-17,2016-09-11,Swansea,Away,1,0,2,2,Not a draw,1,3,3,1.0,Insufficient history
+2016-17,2016-09-16,Liverpool,Home,0,2,1,2,Not a draw,0,7,4,1.75,Insufficient history
+2016-17,2016-09-24,Arsenal,Away,0,3,0,3,Not a draw,0,10,5,2.0,Strong
+2016-17,2016-10-01,Hull,Away,0,0,2,0,0-0,3,7,6,1.1666666666666667,Weak
+2016-17,2016-10-15,Leicester,Home,2,0,3,0,Not a draw,3,8,7,1.1428571428571428,Weak
+2016-17,2016-10-23,Man United,Home,2,0,4,0,Not a draw,3,14,8,1.75,Strong
+2016-17,2016-10-30,Southampton,Away,1,0,2,0,Not a draw,3,13,9,1.4444444444444444,Weak
+2016-17,2016-11-05,Everton,Home,3,0,5,0,Not a draw,3,18,10,1.8,Strong
+2016-17,2016-11-20,Middlesbrough,Away,1,0,1,0,Not a draw,3,11,11,1.0,Weak
+2016-17,2016-11-26,Tottenham,Home,1,1,2,1,Scoring draw,3,24,12,2.0,Strong
+2016-17,2016-12-03,Man City,Away,0,1,3,1,Not a draw,3,30,13,2.3076923076923075,Strong
+2016-17,2016-12-11,West Brom,Home,0,0,1,0,0-0,3,20,14,1.4285714285714286,Weak
+2016-17,2016-12-14,Sunderland,Away,1,0,1,0,Not a draw,3,11,15,0.7333333333333333,Weak
+2016-17,2016-12-17,Crystal Palace,Away,1,0,1,0,Not a draw,3,15,16,0.9375,Weak
+2016-17,2016-12-26,Bournemouth,Home,1,0,3,0,Not a draw,3,21,17,1.2352941176470589,Weak
+2016-17,2016-12-31,Stoke,Home,1,0,4,2,Not a draw,3,21,18,1.1666666666666667,Weak
+2016-17,2017-01-04,Tottenham,Away,0,1,0,2,Not a draw,0,39,19,2.0526315789473686,Strong
+2016-17,2017-01-14,Leicester,Away,1,0,3,0,Not a draw,3,21,20,1.05,Weak
+2016-17,2017-01-22,Hull,Home,1,0,2,0,Not a draw,3,16,21,0.7619047619047619,Weak
+2016-17,2017-01-31,Liverpool,Away,1,0,1,1,Not a draw,1,45,22,2.0454545454545454,Strong
+2016-17,2017-02-04,Arsenal,Home,1,0,3,1,Not a draw,3,47,23,2.0434782608695654,Strong
+2016-17,2017-02-12,Burnley,Away,1,1,1,1,Scoring draw,1,29,24,1.2083333333333333,Weak
+2016-17,2017-02-25,Swansea,Home,1,1,3,1,Scoring draw,3,24,25,0.96,Weak
+2016-17,2017-03-06,West Ham,Away,1,0,2,1,Not a draw,3,33,26,1.2692307692307692,Weak
+2016-17,2017-03-18,Stoke,Away,1,1,2,1,Scoring draw,3,36,28,1.2857142857142858,Weak
+2016-17,2017-04-01,Crystal Palace,Home,1,2,1,2,Not a draw,0,28,28,1.0,Weak
+2016-17,2017-04-05,Man City,Home,2,1,2,1,Not a draw,3,58,29,2.0,Strong
+2016-17,2017-04-08,Bournemouth,Away,2,1,3,1,Not a draw,3,35,31,1.1290322580645162,Weak
+2016-17,2017-04-16,Man United,Away,0,1,0,2,Not a draw,0,57,30,1.9,Strong
+2016-17,2017-04-25,Southampton,Home,2,1,4,2,Not a draw,3,40,31,1.2903225806451613,Weak
+2016-17,2017-04-30,Everton,Away,0,0,3,0,0-0,3,58,34,1.7058823529411764,Strong
+2016-17,2017-05-08,Middlesbrough,Home,2,0,3,0,Not a draw,3,28,35,0.8,Weak
+2016-17,2017-05-12,West Brom,Away,0,0,1,0,0-0,3,45,35,1.2857142857142858,Weak
+2016-17,2017-05-15,Watford,Home,2,1,4,3,Not a draw,3,40,36,1.1111111111111112,Weak
+2016-17,2017-05-21,Sunderland,Home,1,1,5,1,Scoring draw,3,24,37,0.6486486486486487,Weak
+2017-18,2017-08-12,Burnley,Home,0,3,2,3,Not a draw,0,0,0,,Insufficient history
+2017-18,2017-08-20,Tottenham,Away,1,0,2,1,Not a draw,3,3,1,3.0,Insufficient history
+2017-18,2017-08-27,Everton,Home,2,0,2,0,Not a draw,3,4,2,2.0,Insufficient history
+2017-18,2017-09-09,Leicester,Away,1,0,2,1,Not a draw,3,3,3,1.0,Insufficient history
+2017-18,2017-09-17,Arsenal,Home,0,0,0,0,0-0,1,6,4,1.5,Insufficient history
+2017-18,2017-09-23,Stoke,Away,2,0,4,0,Not a draw,3,5,5,1.0,Weak
+2017-18,2017-09-30,Man City,Home,0,0,0,1,0-0,0,16,6,2.6666666666666665,Strong
+2017-18,2017-10-14,Crystal Palace,Away,1,2,1,2,Not a draw,0,0,7,0.0,Weak
+2017-18,2017-10-21,Watford,Home,1,1,4,2,Scoring draw,3,15,8,1.875,Strong
+2017-18,2017-10-28,Bournemouth,Away,0,0,1,0,0-0,3,7,9,0.7777777777777778,Weak
+2017-18,2017-11-05,Man United,Home,0,0,1,0,0-0,3,23,10,2.3,Strong
+2017-18,2017-11-18,West Brom,Away,3,0,4,0,Not a draw,3,10,11,0.9090909090909091,Weak
+2017-18,2017-11-25,Liverpool,Away,0,0,1,1,0-0,1,22,12,1.8333333333333333,Strong
+2017-18,2017-11-29,Swansea,Home,0,0,1,0,0-0,3,9,13,0.6923076923076923,Weak
+2017-18,2017-12-02,Newcastle,Home,2,1,3,1,Not a draw,3,15,14,1.0714285714285714,Weak
+2017-18,2017-12-09,West Ham,Away,0,1,0,1,Not a draw,0,10,15,0.6666666666666666,Weak
+2017-18,2017-12-12,Huddersfield,Away,2,0,3,1,Not a draw,3,18,16,1.125,Weak
+2017-18,2017-12-16,Southampton,Home,1,0,1,0,Not a draw,3,18,17,1.0588235294117647,Weak
+2017-18,2017-12-23,Everton,Away,0,0,0,0,0-0,1,25,18,1.3888888888888888,Weak
+2017-18,2017-12-26,Brighton,Home,0,0,2,0,0-0,3,21,19,1.105263157894737,Weak
+2017-18,2017-12-30,Stoke,Home,3,0,5,0,Not a draw,3,20,20,1.0,Weak
+2017-18,2018-01-03,Arsenal,Away,0,0,2,2,0-0,1,38,21,1.8095238095238095,Strong
+2017-18,2018-01-13,Leicester,Home,0,0,0,0,0-0,1,30,22,1.3636363636363635,Weak
+2017-18,2018-01-20,Brighton,Away,2,0,4,0,Not a draw,3,23,23,1.0,Weak
+2017-18,2018-01-31,Bournemouth,Home,0,0,0,3,0-0,0,25,24,1.0416666666666667,Weak
+2017-18,2018-02-05,Watford,Away,0,1,1,4,Not a draw,0,27,25,1.08,Weak
+2017-18,2018-02-12,West Brom,Home,1,0,3,0,Not a draw,3,20,26,0.7692307692307693,Weak
+2017-18,2018-02-25,Man United,Away,1,1,1,2,Scoring draw,0,56,27,2.074074074074074,Strong
+2017-18,2018-03-04,Man City,Away,0,0,0,1,0-0,0,75,28,2.6785714285714284,Strong
+2017-18,2018-03-10,Crystal Palace,Home,2,0,2,1,Not a draw,3,27,29,0.9310344827586207,Weak
+2017-18,2018-04-01,Tottenham,Home,1,1,1,3,Scoring draw,0,61,30,2.033333333333333,Strong
+2017-18,2018-04-08,West Ham,Home,1,0,1,1,Not a draw,1,33,31,1.064516129032258,Weak
+2017-18,2018-04-14,Southampton,Away,0,1,3,2,Not a draw,3,28,32,0.875,Weak
+2017-18,2018-04-19,Burnley,Away,1,0,2,1,Not a draw,3,52,33,1.5757575757575757,Strong
+2017-18,2018-04-28,Swansea,Away,1,0,1,0,Not a draw,3,33,34,0.9705882352941176,Weak
+2017-18,2018-05-06,Liverpool,Home,1,0,1,0,Not a draw,3,72,36,2.0,Strong
+2017-18,2018-05-09,Huddersfield,Home,0,0,1,1,0-0,1,36,36,1.0,Weak
+2017-18,2018-05-13,Newcastle,Away,0,1,0,3,Not a draw,0,41,37,1.1081081081081081,Weak
+2018-19,2018-08-11,Huddersfield,Away,2,0,3,0,Not a draw,3,0,0,,Insufficient history
+2018-19,2018-08-18,Arsenal,Home,2,2,3,2,Scoring draw,3,0,1,0.0,Insufficient history
+2018-19,2018-08-26,Newcastle,Away,0,0,2,1,0-0,3,1,2,0.5,Insufficient history
+2018-19,2018-09-01,Bournemouth,Home,0,0,2,0,0-0,3,7,3,2.3333333333333335,Insufficient history
+2018-19,2018-09-15,Cardiff,Home,2,1,4,1,Not a draw,3,2,4,0.5,Insufficient history
+2018-19,2018-09-23,West Ham,Away,0,0,0,0,0-0,1,3,5,0.6,Weak
+2018-19,2018-09-29,Liverpool,Home,1,0,1,1,Not a draw,1,18,6,3.0,Strong
+2018-19,2018-10-07,Southampton,Away,1,0,3,0,Not a draw,3,5,7,0.7142857142857143,Weak
+2018-19,2018-10-20,Man United,Home,1,0,2,2,Not a draw,1,13,8,1.625,Strong
+2018-19,2018-10-28,Burnley,Away,1,0,4,0,Not a draw,3,8,9,0.8888888888888888,Weak
+2018-19,2018-11-04,Crystal Palace,Home,1,0,3,1,Not a draw,3,8,10,0.8,Weak
+2018-19,2018-11-11,Everton,Home,0,0,0,0,0-0,1,18,11,1.6363636363636365,Strong
+2018-19,2018-11-24,Tottenham,Away,0,2,1,3,Not a draw,0,27,12,2.25,Strong
+2018-19,2018-12-02,Fulham,Home,1,0,2,0,Not a draw,3,8,13,0.6153846153846154,Weak
+2018-19,2018-12-05,Wolves,Away,1,0,1,2,Not a draw,0,16,14,1.1428571428571428,Weak
+2018-19,2018-12-08,Man City,Home,1,0,2,0,Not a draw,3,41,15,2.7333333333333334,Strong
+2018-19,2018-12-16,Brighton,Away,2,0,2,1,Not a draw,3,21,16,1.3125,Weak
+2018-19,2018-12-22,Leicester,Home,0,0,0,1,0-0,0,22,17,1.2941176470588236,Weak
+2018-19,2018-12-26,Watford,Away,1,1,2,1,Scoring draw,3,27,18,1.5,Strong
+2018-19,2018-12-30,Crystal Palace,Away,0,0,1,0,0-0,3,19,19,1.0,Weak
+2018-19,2019-01-02,Southampton,Home,0,0,0,0,0-0,1,15,20,0.75,Weak
+2018-19,2019-01-12,Newcastle,Home,1,1,2,1,Scoring draw,3,18,21,0.8571428571428571,Weak
+2018-19,2019-01-19,Arsenal,Away,0,2,0,2,Not a draw,0,41,22,1.8636363636363635,Strong
+2018-19,2019-01-30,Bournemouth,Away,0,0,0,4,0-0,0,30,23,1.3043478260869565,Weak
+2018-19,2019-02-02,Huddersfield,Home,2,0,5,0,Not a draw,3,11,24,0.4583333333333333,Weak
+2018-19,2019-02-10,Man City,Away,0,4,0,6,Not a draw,0,62,26,2.3846153846153846,Strong
+2018-19,2019-02-27,Tottenham,Home,0,0,2,0,0-0,3,60,27,2.2222222222222223,Strong
+2018-19,2019-03-03,Fulham,Away,2,1,2,1,Not a draw,3,17,28,0.6071428571428571,Weak
+2018-19,2019-03-10,Wolves,Home,0,0,1,1,0-0,1,43,29,1.4827586206896552,Weak
+2018-19,2019-03-17,Everton,Away,0,0,0,2,0-0,0,37,30,1.2333333333333334,Weak
+2018-19,2019-03-31,Cardiff,Away,0,0,2,1,0-0,3,28,30,0.9333333333333333,Weak
+2018-19,2019-04-03,Brighton,Home,1,0,3,0,Not a draw,3,33,30,1.1,Weak
+2018-19,2019-04-08,West Ham,Home,1,0,2,0,Not a draw,3,42,32,1.3125,Weak
+2018-19,2019-04-14,Liverpool,Away,0,0,0,2,0-0,0,82,33,2.484848484848485,Strong
+2018-19,2019-04-22,Burnley,Home,2,2,2,2,Scoring draw,1,39,34,1.1470588235294117,Weak
+2018-19,2019-04-28,Man United,Away,1,1,1,1,Scoring draw,1,64,35,1.8285714285714285,Strong
+2018-19,2019-05-05,Watford,Home,0,0,3,0,0-0,3,50,36,1.3888888888888888,Weak
+2018-19,2019-05-12,Leicester,Away,0,0,0,0,0-0,1,51,37,1.3783783783783783,Weak
+2019-20,2019-08-11,Man United,Away,0,1,0,4,Not a draw,0,0,0,,Insufficient history
+2019-20,2019-08-18,Leicester,Home,1,0,1,1,Not a draw,1,1,1,1.0,Insufficient history
+2019-20,2019-08-24,Norwich,Away,2,2,3,2,Scoring draw,3,3,2,1.5,Insufficient history
+2019-20,2019-08-31,Sheffield United,Home,2,0,2,2,Not a draw,1,4,3,1.3333333333333333,Insufficient history
+2019-20,2019-09-14,Wolves,Away,3,0,5,2,Not a draw,3,3,4,0.75,Insufficient history
+2019-20,2019-09-22,Liverpool,Home,0,2,1,2,Not a draw,0,15,5,3.0,Strong
+2019-20,2019-09-28,Brighton,Home,0,0,2,0,0-0,3,6,6,1.0,Weak
+2019-20,2019-10-06,Southampton,Away,3,1,4,1,Not a draw,3,7,7,1.0,Weak
+2019-20,2019-10-19,Newcastle,Home,0,0,1,0,0-0,3,8,8,1.0,Weak
+2019-20,2019-10-26,Burnley,Away,2,0,4,2,Not a draw,3,12,9,1.3333333333333333,Weak
+2019-20,2019-11-02,Watford,Away,1,0,2,1,Not a draw,3,5,10,0.5,Weak
+2019-20,2019-11-09,Crystal Palace,Home,0,0,2,0,0-0,3,15,11,1.3636363636363635,Weak
+2019-20,2019-11-23,Man City,Away,1,2,1,2,Not a draw,0,25,12,2.0833333333333335,Strong
+2019-20,2019-11-30,West Ham,Home,0,0,0,1,0-0,0,13,13,1.0,Weak
+2019-20,2019-12-04,Aston Villa,Home,1,1,2,1,Scoring draw,3,15,14,1.0714285714285714,Weak
+2019-20,2019-12-07,Everton,Away,0,1,1,3,Not a draw,0,14,15,0.9333333333333333,Weak
+2019-20,2019-12-14,Bournemouth,Home,0,0,0,1,0-0,0,16,16,1.0,Weak
+2019-20,2019-12-22,Tottenham,Away,2,0,2,0,Not a draw,3,26,17,1.5294117647058822,Strong
+2019-20,2019-12-26,Southampton,Home,0,1,0,2,Not a draw,0,18,18,1.0,Weak
+2019-20,2019-12-29,Arsenal,Away,0,1,2,1,Not a draw,3,24,19,1.263157894736842,Weak
+2019-20,2020-01-01,Brighton,Away,1,0,1,1,Not a draw,1,23,20,1.15,Weak
+2019-20,2020-01-11,Burnley,Home,2,0,3,0,Not a draw,3,24,21,1.1428571428571428,Weak
+2019-20,2020-01-18,Newcastle,Away,0,0,0,1,0-0,0,26,22,1.1818181818181819,Weak
+2019-20,2020-01-21,Arsenal,Home,1,0,2,2,Not a draw,1,29,23,1.2608695652173914,Weak
+2019-20,2020-02-01,Leicester,Away,0,0,2,2,0-0,1,48,24,2.0,Strong
+2019-20,2020-02-17,Man United,Home,0,1,0,2,Not a draw,0,35,25,1.4,Weak
+2019-20,2020-02-22,Tottenham,Home,1,0,2,1,Not a draw,3,40,26,1.5384615384615385,Strong
+2019-20,2020-02-29,Bournemouth,Away,1,0,2,2,Not a draw,1,26,27,0.9629629629629629,Weak
+2019-20,2020-03-08,Everton,Home,2,0,4,0,Not a draw,3,37,28,1.3214285714285714,Weak
+2019-20,2020-06-21,Aston Villa,Away,0,1,2,1,Not a draw,3,26,29,0.896551724137931,Weak
+2019-20,2020-06-25,Man City,Home,1,0,2,1,Not a draw,3,63,30,2.1,Strong
+2019-20,2020-07-01,West Ham,Away,1,1,2,3,Scoring draw,0,27,31,0.8709677419354839,Weak
+2019-20,2020-07-04,Watford,Home,2,0,3,0,Not a draw,3,28,32,0.875,Weak
+2019-20,2020-07-07,Crystal Palace,Away,2,1,3,2,Not a draw,3,42,33,1.2727272727272727,Weak
+2019-20,2020-07-11,Sheffield United,Away,0,2,0,3,Not a draw,0,51,34,1.5,Strong
+2019-20,2020-07-14,Norwich,Home,1,0,1,0,Not a draw,3,21,35,0.6,Weak
+2019-20,2020-07-22,Liverpool,Away,1,3,3,5,Not a draw,0,93,36,2.5833333333333335,Strong
+2019-20,2020-07-26,Wolves,Home,2,0,2,0,Not a draw,3,59,37,1.5945945945945945,Strong
+2020-21,2020-09-14,Brighton,Away,1,0,3,1,Not a draw,3,0,0,,Insufficient history
+2020-21,2020-09-20,Liverpool,Home,0,0,0,2,0-0,0,3,1,3.0,Insufficient history
+2020-21,2020-09-26,West Brom,Away,0,3,3,3,Not a draw,1,0,2,0.0,Insufficient history
+2020-21,2020-10-03,Crystal Palace,Home,0,0,4,0,0-0,3,6,3,2.0,Insufficient history
+2020-21,2020-10-17,Southampton,Home,2,1,3,3,Not a draw,1,6,4,1.5,Insufficient history
+2020-21,2020-10-24,Man United,Away,0,0,0,0,0-0,1,6,4,1.5,Insufficient history
+2020-21,2020-10-31,Burnley,Away,1,0,3,0,Not a draw,3,1,5,0.2,Weak
+2020-21,2020-11-07,Sheffield United,Home,2,1,4,1,Not a draw,3,1,7,0.14285714285714285,Weak
+2020-21,2020-11-21,Newcastle,Away,1,0,2,0,Not a draw,3,11,8,1.375,Weak
+2020-21,2020-11-29,Tottenham,Home,0,0,0,0,0-0,1,20,9,2.2222222222222223,Strong
+2020-21,2020-12-05,Leeds,Home,1,1,3,1,Scoring draw,3,14,10,1.4,Weak
+2020-21,2020-12-12,Everton,Away,0,1,0,1,Not a draw,0,17,11,1.5454545454545454,Strong
+2020-21,2020-12-15,Wolves,Away,0,0,1,2,0-0,0,17,12,1.4166666666666667,Weak
+2020-21,2020-12-21,West Ham,Home,1,0,3,0,Not a draw,3,21,13,1.6153846153846154,Strong
+2020-21,2020-12-26,Arsenal,Away,0,2,1,3,Not a draw,0,14,14,1.0,Weak
+2020-21,2020-12-28,Aston Villa,Home,1,0,1,1,Not a draw,1,25,13,1.9230769230769231,Strong
+2020-21,2021-01-03,Man City,Home,0,3,1,3,Not a draw,0,26,14,1.8571428571428572,Strong
+2020-21,2021-01-16,Fulham,Away,0,0,1,0,0-0,3,12,16,0.75,Weak
+2020-21,2021-01-19,Leicester,Away,0,2,0,2,Not a draw,0,35,18,1.9444444444444444,Strong
+2020-21,2021-01-27,Wolves,Home,0,0,0,0,0-0,1,22,19,1.1578947368421053,Weak
+2020-21,2021-01-31,Burnley,Home,1,0,2,0,Not a draw,3,22,19,1.1578947368421053,Weak
+2020-21,2021-02-04,Tottenham,Away,1,0,1,0,Not a draw,3,33,20,1.65,Strong
+2020-21,2021-02-07,Sheffield United,Away,1,0,2,1,Not a draw,3,11,22,0.5,Weak
+2020-21,2021-02-15,Newcastle,Home,2,0,2,0,Not a draw,3,25,23,1.0869565217391304,Weak
+2020-21,2021-02-20,Southampton,Away,0,1,1,1,Not a draw,1,29,23,1.2608695652173914,Weak
+2020-21,2021-02-28,Man United,Home,0,0,0,0,0-0,1,49,25,1.96,Strong
+2020-21,2021-03-04,Liverpool,Away,1,0,1,0,Not a draw,3,43,26,1.6538461538461537,Strong
+2020-21,2021-03-08,Everton,Home,1,0,2,0,Not a draw,3,46,26,1.7692307692307692,Strong
+2020-21,2021-03-13,Leeds,Away,0,0,0,0,0-0,1,35,27,1.2962962962962963,Weak
+2020-21,2021-04-03,West Brom,Home,1,2,2,5,Not a draw,0,18,29,0.6206896551724138,Weak
+2020-21,2021-04-10,Crystal Palace,Away,3,0,4,1,Not a draw,3,38,30,1.2666666666666666,Weak
+2020-21,2021-04-20,Brighton,Home,0,0,0,0,0-0,1,33,31,1.064516129032258,Weak
+2020-21,2021-04-24,West Ham,Away,1,0,1,0,Not a draw,3,55,32,1.71875,Strong
+2020-21,2021-05-01,Fulham,Home,1,0,2,0,Not a draw,3,27,33,0.8181818181818182,Weak
+2020-21,2021-05-08,Man City,Away,0,1,2,1,Not a draw,3,80,34,2.3529411764705883,Strong
+2020-21,2021-05-12,Arsenal,Home,0,1,0,1,Not a draw,0,52,35,1.4857142857142858,Weak
+2020-21,2021-05-18,Leicester,Home,0,0,2,1,0-0,3,66,36,1.8333333333333333,Strong
+2020-21,2021-05-23,Aston Villa,Away,0,1,1,2,Not a draw,0,52,37,1.4054054054054055,Weak
+2021-22,2021-08-14,Crystal Palace,Home,2,0,3,0,Not a draw,3,0,0,,Insufficient history
+2021-22,2021-08-22,Arsenal,Away,2,0,2,0,Not a draw,3,0,1,0.0,Insufficient history
+2021-22,2021-08-28,Liverpool,Away,1,1,1,1,Scoring draw,1,6,2,3.0,Insufficient history
+2021-22,2021-09-11,Aston Villa,Home,1,0,3,0,Not a draw,3,4,3,1.3333333333333333,Insufficient history
+2021-22,2021-09-19,Tottenham,Away,0,0,3,0,0-0,3,9,4,2.25,Insufficient history
+2021-22,2021-09-25,Man City,Home,0,0,0,1,0-0,0,10,5,2.0,Strong
+2021-22,2021-10-02,Southampton,Home,1,0,3,1,Not a draw,3,4,6,0.6666666666666666,Weak
+2021-22,2021-10-16,Brentford,Away,1,0,1,0,Not a draw,3,12,7,1.7142857142857142,Strong
+2021-22,2021-10-23,Norwich,Home,3,0,7,0,Not a draw,3,2,8,0.25,Weak
+2021-22,2021-10-30,Newcastle,Away,0,0,3,0,0-0,3,4,9,0.4444444444444444,Weak
+2021-22,2021-11-06,Burnley,Home,1,0,1,1,Not a draw,1,7,10,0.7,Weak
+2021-22,2021-11-20,Leicester,Away,2,0,3,0,Not a draw,3,15,11,1.3636363636363635,Weak
+2021-22,2021-11-28,Man United,Home,0,0,1,1,0-0,1,17,12,1.4166666666666667,Weak
+2021-22,2021-12-01,Watford,Away,1,1,2,1,Scoring draw,3,13,13,1.0,Weak
+2021-22,2021-12-04,West Ham,Away,2,1,2,3,Not a draw,0,24,14,1.7142857142857142,Strong
+2021-22,2021-12-11,Leeds,Home,1,1,3,2,Scoring draw,3,16,15,1.0666666666666667,Weak
+2021-22,2021-12-16,Everton,Home,0,0,1,1,0-0,1,18,16,1.125,Weak
+2021-22,2021-12-19,Wolves,Away,0,0,0,0,0-0,1,24,17,1.411764705882353,Weak
+2021-22,2021-12-26,Aston Villa,Away,1,1,3,1,Scoring draw,3,22,17,1.2941176470588236,Weak
+2021-22,2021-12-29,Brighton,Home,1,0,1,1,Not a draw,1,23,17,1.3529411764705883,Weak
+2021-22,2022-01-02,Liverpool,Home,2,2,2,2,Scoring draw,1,41,19,2.1578947368421053,Strong
+2021-22,2022-01-15,Man City,Away,0,0,0,1,0-0,0,53,21,2.5238095238095237,Strong
+2021-22,2022-01-18,Brighton,Away,1,0,1,1,Not a draw,1,28,20,1.4,Weak
+2021-22,2022-01-23,Tottenham,Home,0,0,2,0,0-0,3,36,19,1.894736842105263,Strong
+2021-22,2022-02-19,Crystal Palace,Away,0,0,1,0,0-0,3,26,24,1.0833333333333333,Weak
+2021-22,2022-03-05,Burnley,Away,0,0,4,0,0-0,3,21,25,0.84,Weak
+2021-22,2022-03-10,Norwich,Away,2,0,3,1,Not a draw,3,17,27,0.6296296296296297,Weak
+2021-22,2022-03-13,Newcastle,Home,0,0,1,0,0-0,3,31,27,1.1481481481481481,Weak
+2021-22,2022-04-02,Brentford,Home,0,0,1,4,0-0,0,30,30,1.0,Weak
+2021-22,2022-04-09,Southampton,Away,4,0,6,0,Not a draw,3,36,30,1.2,Weak
+2021-22,2022-04-20,Arsenal,Home,2,2,2,4,Scoring draw,0,54,31,1.7419354838709677,Strong
+2021-22,2022-04-24,West Ham,Home,0,0,1,0,0-0,3,52,33,1.5757575757575757,Strong
+2021-22,2022-04-28,Man United,Away,0,0,1,1,0-0,1,54,34,1.588235294117647,Strong
+2021-22,2022-05-01,Everton,Away,0,0,0,1,0-0,0,29,32,0.90625,Weak
+2021-22,2022-05-07,Wolves,Home,0,0,2,2,0-0,1,49,34,1.4411764705882353,Weak
+2021-22,2022-05-11,Leeds,Away,1,0,3,0,Not a draw,3,34,35,0.9714285714285714,Weak
+2021-22,2022-05-19,Leicester,Home,1,1,1,1,Scoring draw,1,48,36,1.3333333333333333,Weak
+2021-22,2022-05-22,Watford,Home,1,0,2,1,Not a draw,3,23,37,0.6216216216216216,Weak
+2022-23,2022-08-06,Everton,Away,1,0,1,0,Not a draw,3,0,0,,Insufficient history
+2022-23,2022-08-14,Tottenham,Home,1,0,2,2,Not a draw,1,3,1,3.0,Insufficient history
+2022-23,2022-08-21,Leeds,Away,0,2,0,3,Not a draw,0,4,2,2.0,Insufficient history
+2022-23,2022-08-27,Leicester,Home,0,0,2,1,0-0,3,1,3,0.3333333333333333,Insufficient history
+2022-23,2022-08-30,Southampton,Away,1,2,1,2,Not a draw,0,4,4,1.0,Insufficient history
+2022-23,2022-09-03,West Ham,Home,0,0,2,1,0-0,3,4,5,0.8,Weak
+2022-23,2022-10-01,Crystal Palace,Away,1,1,2,1,Scoring draw,3,6,6,1.0,Weak
+2022-23,2022-10-08,Wolves,Home,1,0,3,0,Not a draw,3,6,8,0.75,Weak
+2022-23,2022-10-16,Aston Villa,Away,1,0,2,0,Not a draw,3,9,9,1.0,Weak
+2022-23,2022-10-19,Brentford,Away,0,0,0,0,0-0,1,13,10,1.3,Weak
+2022-23,2022-10-22,Man United,Home,0,0,1,1,0-0,1,19,10,1.9,Strong
+2022-23,2022-10-29,Brighton,Away,0,3,1,4,Not a draw,0,15,11,1.3636363636363635,Weak
+2022-23,2022-11-06,Arsenal,Home,0,0,0,1,0-0,0,31,12,2.5833333333333335,Strong
+2022-23,2022-11-12,Newcastle,Away,0,0,0,1,0-0,0,27,14,1.9285714285714286,Strong
+2022-23,2022-12-27,Bournemouth,Home,2,0,2,0,Not a draw,3,16,15,1.0666666666666667,Weak
+2022-23,2023-01-01,Nott'm Forest,Away,1,0,1,1,Not a draw,1,13,16,0.8125,Weak
+2022-23,2023-01-05,Man City,Home,0,0,0,1,0-0,0,36,16,2.25,Strong
+2022-23,2023-01-12,Fulham,Away,0,1,1,2,Not a draw,0,28,18,1.5555555555555556,Strong
+2022-23,2023-01-15,Crystal Palace,Home,0,0,1,0,0-0,3,22,17,1.2941176470588236,Weak
+2022-23,2023-01-21,Liverpool,Away,0,0,0,0,0-0,1,28,18,1.5555555555555556,Strong
+2022-23,2023-02-03,Fulham,Home,0,0,0,0,0-0,1,31,21,1.4761904761904763,Weak
+2022-23,2023-02-11,West Ham,Away,1,1,1,1,Scoring draw,1,19,21,0.9047619047619048,Weak
+2022-23,2023-02-18,Southampton,Home,0,1,0,1,Not a draw,0,15,22,0.6818181818181818,Weak
+2022-23,2023-02-26,Tottenham,Away,0,0,0,2,0-0,0,42,24,1.75,Strong
+2022-23,2023-03-04,Leeds,Home,0,0,1,0,0-0,3,22,24,0.9166666666666666,Weak
+2022-23,2023-03-11,Leicester,Away,2,1,3,1,Not a draw,3,24,25,0.96,Weak
+2022-23,2023-03-18,Everton,Home,0,0,2,2,0-0,1,25,27,0.9259259259259259,Weak
+2022-23,2023-04-01,Aston Villa,Home,0,1,0,2,Not a draw,0,38,27,1.4074074074074074,Weak
+2022-23,2023-04-04,Liverpool,Home,0,0,0,0,0-0,1,42,27,1.5555555555555556,Strong
+2022-23,2023-04-08,Wolves,Away,0,1,0,1,Not a draw,0,28,29,0.9655172413793104,Weak
+2022-23,2023-04-15,Brighton,Home,1,1,1,2,Scoring draw,0,46,28,1.6428571428571428,Strong
+2022-23,2023-04-26,Brentford,Home,0,1,0,2,Not a draw,0,44,32,1.375,Weak
+2022-23,2023-05-02,Arsenal,Away,0,3,1,3,Not a draw,0,75,33,2.272727272727273,Strong
+2022-23,2023-05-06,Bournemouth,Away,1,1,3,1,Scoring draw,3,39,34,1.1470588235294117,Weak
+2022-23,2023-05-13,Nott'm Forest,Home,0,1,2,2,Not a draw,1,33,35,0.9428571428571428,Weak
+2022-23,2023-05-21,Man City,Away,0,1,0,1,Not a draw,0,85,35,2.4285714285714284,Strong
+2022-23,2023-05-25,Man United,Away,0,2,1,4,Not a draw,0,69,36,1.9166666666666667,Strong
+2022-23,2023-05-28,Newcastle,Home,1,1,1,1,Scoring draw,1,70,37,1.8918918918918919,Strong
+2023-24,2023-08-13,Liverpool,Home,1,1,1,1,Scoring draw,1,0,0,,Insufficient history
+2023-24,2023-08-20,West Ham,Away,1,1,1,3,Scoring draw,0,1,1,1.0,Insufficient history
+2023-24,2023-08-25,Luton,Home,1,0,3,0,Not a draw,3,0,1,0.0,Insufficient history
+2023-24,2023-09-02,Nott'm Forest,Home,0,0,0,1,0-0,0,3,3,1.0,Insufficient history
+2023-24,2023-09-17,Bournemouth,Away,0,0,0,0,0-0,1,2,4,0.5,Insufficient history
+2023-24,2023-09-24,Aston Villa,Home,0,0,0,1,0-0,0,9,5,1.8,Strong
+2023-24,2023-10-02,Fulham,Away,2,0,2,0,Not a draw,3,8,6,1.3333333333333333,Weak
+2023-24,2023-10-07,Burnley,Away,1,1,4,1,Scoring draw,3,4,7,0.5714285714285714,Weak
+2023-24,2023-10-21,Arsenal,Home,1,0,2,2,Not a draw,1,20,8,2.5,Strong
+2023-24,2023-10-28,Brentford,Home,0,0,0,2,0-0,0,10,9,1.1111111111111112,Weak
+2023-24,2023-11-06,Tottenham,Away,1,1,4,1,Scoring draw,3,26,10,2.6,Strong
+2023-24,2023-11-12,Man City,Home,2,2,4,4,Scoring draw,1,27,11,2.4545454545454546,Strong
+2023-24,2023-11-25,Newcastle,Away,1,1,1,4,Scoring draw,0,20,12,1.6666666666666667,Strong
+2023-24,2023-12-03,Brighton,Home,2,1,3,2,Not a draw,3,22,13,1.6923076923076923,Strong
+2023-24,2023-12-06,Man United,Away,1,1,1,2,Scoring draw,0,24,14,1.7142857142857142,Strong
+2023-24,2023-12-10,Everton,Away,0,0,0,2,0-0,0,20,15,1.3333333333333333,Weak
+2023-24,2023-12-16,Sheffield United,Home,0,0,2,0,0-0,3,8,16,0.5,Weak
+2023-24,2023-12-24,Wolves,Away,0,0,1,2,0-0,0,19,17,1.1176470588235294,Weak
+2023-24,2023-12-27,Crystal Palace,Home,1,1,2,1,Scoring draw,3,18,18,1.0,Weak
+2023-24,2023-12-30,Luton,Away,2,0,3,2,Not a draw,3,15,18,0.8333333333333334,Weak
+2023-24,2024-01-13,Fulham,Home,1,0,1,0,Not a draw,3,24,20,1.2,Weak
+2023-24,2024-01-31,Liverpool,Away,0,2,1,4,Not a draw,0,48,21,2.2857142857142856,Strong
+2023-24,2024-02-04,Wolves,Home,1,2,2,4,Not a draw,0,29,22,1.3181818181818181,Weak
+2023-24,2024-02-12,Crystal Palace,Away,0,1,3,1,Not a draw,3,24,23,1.0434782608695652,Weak
+2023-24,2024-02-17,Man City,Away,1,0,1,1,Not a draw,1,52,23,2.260869565217391,Strong
+2023-24,2024-03-02,Brentford,Away,1,0,2,2,Not a draw,1,25,26,0.9615384615384616,Weak
+2023-24,2024-03-11,Newcastle,Home,1,1,3,2,Scoring draw,3,40,27,1.4814814814814814,Weak
+2023-24,2024-03-30,Burnley,Home,1,0,2,2,Not a draw,1,17,29,0.5862068965517241,Weak
+2023-24,2024-04-04,Man United,Home,2,2,4,3,Scoring draw,3,48,29,1.6551724137931034,Strong
+2023-24,2024-04-07,Sheffield United,Away,1,1,2,2,Scoring draw,1,15,30,0.5,Weak
+2023-24,2024-04-15,Everton,Home,4,0,6,0,Not a draw,3,35,31,1.1290322580645162,Weak
+2023-24,2024-04-23,Arsenal,Away,0,1,0,5,Not a draw,0,74,33,2.242424242424242,Strong
+2023-24,2024-04-27,Aston Villa,Away,0,2,2,2,Not a draw,1,66,34,1.9411764705882353,Strong
+2023-24,2024-05-02,Tottenham,Home,1,0,2,0,Not a draw,3,60,33,1.8181818181818181,Strong
+2023-24,2024-05-05,West Ham,Home,3,0,5,0,Not a draw,3,49,35,1.4,Weak
+2023-24,2024-05-11,Nott'm Forest,Away,1,1,3,2,Scoring draw,3,33,36,0.9166666666666666,Weak
+2023-24,2024-05-15,Brighton,Away,1,0,2,1,Not a draw,3,48,36,1.3333333333333333,Weak
+2023-24,2024-05-19,Bournemouth,Home,1,0,2,1,Not a draw,3,48,37,1.2972972972972974,Weak
+2024-25,2024-08-18,Man City,Home,0,1,0,2,Not a draw,0,0,0,,Insufficient history
+2024-25,2024-08-25,Wolves,Away,2,2,6,2,Scoring draw,3,0,1,0.0,Insufficient history
+2024-25,2024-09-01,Crystal Palace,Home,1,0,1,1,Not a draw,1,0,2,0.0,Insufficient history
+2024-25,2024-09-14,Bournemouth,Away,0,0,1,0,0-0,3,5,3,1.6666666666666667,Insufficient history
+2024-25,2024-09-21,West Ham,Away,2,0,3,0,Not a draw,3,4,4,1.0,Insufficient history
+2024-25,2024-09-28,Brighton,Home,4,2,4,2,Not a draw,3,9,5,1.8,Strong
+2024-25,2024-10-06,Nott'm Forest,Home,0,0,1,1,0-0,1,9,6,1.5,Strong
+2024-25,2024-10-20,Liverpool,Away,0,1,1,2,Not a draw,0,18,7,2.5714285714285716,Strong
+2024-25,2024-10-27,Newcastle,Home,1,1,2,1,Scoring draw,3,12,8,1.5,Strong
+2024-25,2024-11-03,Man United,Away,0,0,1,1,0-0,1,11,9,1.2222222222222223,Weak
+2024-25,2024-11-10,Arsenal,Home,0,0,1,1,0-0,1,18,10,1.8,Strong
+2024-25,2024-11-23,Leicester,Away,1,0,2,1,Not a draw,3,10,11,0.9090909090909091,Weak
+2024-25,2024-12-01,Aston Villa,Home,2,0,3,0,Not a draw,3,19,12,1.5833333333333333,Strong
+2024-25,2024-12-04,Southampton,Away,3,1,5,1,Not a draw,3,5,13,0.38461538461538464,Weak
+2024-25,2024-12-08,Tottenham,Away,1,2,4,3,Not a draw,3,20,14,1.4285714285714286,Weak
+2024-25,2024-12-15,Brentford,Home,1,0,2,1,Not a draw,3,23,15,1.5333333333333334,Strong
+2024-25,2024-12-22,Everton,Away,0,0,0,0,0-0,1,15,15,1.0,Weak
+2024-25,2024-12-26,Fulham,Home,1,0,1,2,Not a draw,0,25,17,1.4705882352941178,Weak
+2024-25,2024-12-30,Ipswich,Away,0,1,0,2,Not a draw,0,12,18,0.6666666666666666,Weak
+2024-25,2025-01-04,Crystal Palace,Away,1,0,1,1,Not a draw,1,20,19,1.0526315789473684,Weak
+2024-25,2025-01-14,Bournemouth,Home,1,0,2,2,Not a draw,1,33,20,1.65,Strong
+2024-25,2025-01-20,Wolves,Home,1,1,3,1,Scoring draw,3,16,21,0.7619047619047619,Weak
+2024-25,2025-01-25,Man City,Away,1,1,1,3,Scoring draw,0,38,22,1.7272727272727273,Strong
+2024-25,2025-02-03,West Ham,Home,0,1,2,1,Not a draw,3,27,23,1.173913043478261,Weak
+2024-25,2025-02-14,Brighton,Away,0,2,0,3,Not a draw,0,34,24,1.4166666666666667,Weak
+2024-25,2025-02-22,Aston Villa,Away,1,0,1,2,Not a draw,0,39,26,1.5,Strong
+2024-25,2025-02-25,Southampton,Home,3,0,4,0,Not a draw,3,9,26,0.34615384615384615,Weak
+2024-25,2025-03-09,Leicester,Home,0,0,1,0,0-0,3,17,27,0.6296296296296297,Weak
+2024-25,2025-03-16,Arsenal,Away,0,1,0,1,Not a draw,0,55,28,1.9642857142857142,Strong
+2024-25,2025-04-03,Tottenham,Home,0,0,1,0,0-0,3,34,29,1.1724137931034482,Weak
+2024-25,2025-04-06,Brentford,Away,0,0,0,0,0-0,1,41,30,1.3666666666666667,Weak
+2024-25,2025-04-13,Ipswich,Home,0,2,2,2,Not a draw,1,20,31,0.6451612903225806,Weak
+2024-25,2025-04-20,Fulham,Away,0,1,2,1,Not a draw,3,48,32,1.5,Strong
+2024-25,2025-04-26,Everton,Home,1,0,1,0,Not a draw,3,38,33,1.1515151515151516,Weak
+2024-25,2025-05-04,Liverpool,Home,1,0,3,1,Not a draw,3,82,34,2.411764705882353,Strong
+2024-25,2025-05-11,Newcastle,Away,0,1,0,2,Not a draw,0,63,35,1.8,Strong
+2024-25,2025-05-16,Man United,Home,0,0,1,0,0-0,3,39,36,1.0833333333333333,Weak
+2024-25,2025-05-25,Nott'm Forest,Away,0,0,1,0,0-0,3,65,37,1.7567567567567568,Strong
+2025-26,2025-08-17,Crystal Palace,Home,0,0,0,0,0-0,1,0,0,,Insufficient history
+2025-26,2025-08-22,West Ham,Away,3,1,5,1,Not a draw,3,0,1,0.0,Insufficient history
+2025-26,2025-08-30,Fulham,Home,1,0,2,0,Not a draw,3,2,2,1.0,Insufficient history
+2025-26,2025-09-13,Brentford,Away,0,1,2,2,Not a draw,1,3,3,1.0,Insufficient history
+2025-26,2025-09-20,Man United,Away,0,2,1,2,Not a draw,0,4,4,1.0,Insufficient history
+2025-26,2025-09-27,Brighton,Home,1,0,1,3,Not a draw,0,5,5,1.0,Weak
+2025-26,2025-10-04,Liverpool,Home,1,0,2,1,Not a draw,3,15,6,2.5,Strong
+2025-26,2025-10-18,Nott'm Forest,Away,0,0,3,0,0-0,3,5,7,0.7142857142857143,Weak
+2025-26,2025-10-25,Sunderland,Home,1,1,1,2,Scoring draw,0,14,8,1.75,Strong
+2025-26,2025-11-01,Tottenham,Away,1,0,1,0,Not a draw,3,17,9,1.8888888888888888,Strong
+2025-26,2025-11-08,Wolves,Home,0,0,3,0,0-0,3,2,10,0.2,Weak
+2025-26,2025-11-22,Burnley,Away,1,0,2,0,Not a draw,3,10,11,0.9090909090909091,Weak
+2025-26,2025-11-30,Arsenal,Home,0,0,1,1,0-0,1,29,12,2.4166666666666665,Strong
+2025-26,2025-12-03,Leeds,Away,0,2,1,3,Not a draw,0,11,13,0.8461538461538461,Weak
+2025-26,2025-12-06,Bournemouth,Away,0,0,0,0,0-0,1,19,14,1.3571428571428572,Weak
+2025-26,2025-12-13,Everton,Home,2,0,2,0,Not a draw,3,24,15,1.6,Strong
+2025-26,2025-12-20,Newcastle,Away,0,2,2,2,Not a draw,1,22,16,1.375,Weak
+2025-26,2025-12-27,Aston Villa,Home,1,0,1,2,Not a draw,0,36,17,2.1176470588235294,Strong
+2025-26,2025-12-30,Bournemouth,Home,2,2,2,2,Scoring draw,1,22,18,1.2222222222222223,Weak
+2025-26,2026-01-04,Man City,Away,0,1,1,1,Not a draw,1,41,19,2.1578947368421053,Strong
+2025-26,2026-01-07,Fulham,Away,0,0,1,2,0-0,0,28,20,1.4,Weak
+2025-26,2026-01-17,Brentford,Home,1,0,2,0,Not a draw,3,33,21,1.5714285714285714,Strong
+2025-26,2026-01-25,Crystal Palace,Away,1,0,3,1,Not a draw,3,28,22,1.2727272727272727,Weak
+2025-26,2026-01-31,West Ham,Home,0,2,3,2,Not a draw,3,20,23,0.8695652173913043,Weak
+2025-26,2026-02-07,Wolves,Away,3,0,3,1,Not a draw,3,8,24,0.3333333333333333,Weak
+2025-26,2026-02-10,Leeds,Home,1,0,2,2,Not a draw,1,29,25,1.16,Weak
+2025-26,2026-02-21,Burnley,Home,1,0,1,1,Not a draw,1,18,26,0.6923076923076923,Weak
+2025-26,2026-03-01,Arsenal,Away,1,1,1,2,Scoring draw,0,61,28,2.1785714285714284,Strong
+2025-26,2026-03-04,Aston Villa,Away,2,1,4,1,Not a draw,3,51,28,1.8214285714285714,Strong
+2025-26,2026-03-14,Newcastle,Home,0,1,0,1,Not a draw,0,39,29,1.3448275862068966,Weak
+2025-26,2026-03-21,Everton,Away,0,1,0,3,Not a draw,0,43,30,1.4333333333333333,Weak
+2025-26,2026-04-12,Man City,Home,0,0,0,3,0-0,0,61,30,2.033333333333333,Strong
+2025-26,2026-04-18,Man United,Home,0,1,0,1,Not a draw,0,55,32,1.71875,Strong
+2025-26,2026-04-21,Brighton,Away,0,1,0,3,Not a draw,0,47,33,1.4242424242424243,Weak
+2025-26,2026-05-04,Nott'm Forest,Home,0,2,1,3,Not a draw,0,39,34,1.1470588235294117,Weak
+2025-26,2026-05-09,Liverpool,Away,1,1,1,1,Scoring draw,1,58,35,1.6571428571428573,Strong
+2025-26,2026-05-19,Tottenham,Home,1,0,2,1,Not a draw,3,38,36,1.0555555555555556,Weak
+2025-26,2026-05-24,Sunderland,Away,0,1,1,2,Not a draw,0,51,37,1.3783783783783783,Weak
